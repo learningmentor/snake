@@ -1,1 +1,4 @@
-# snake game ojnklr;f
+# snake game 
+
+
+To play click the Link below : https://learningmentor.github.io/snake/
